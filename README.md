@@ -2,6 +2,7 @@
 ## Analyzing skin lesions to uncover diagnostic patterns, risk factors, and early detection opportunities using advanced SQL
 
 ![image alt](https://github.com/yvonnemetet-netizen/My-Image-folder-/blob/main/sunscreen.jpg)
+
 *Disclaimer:The dataset used in this project is synthetic and was generated solely for research, learning, and demonstration purposes. 
 It does not contain any real patient information and should not be interpreted as representing actual clinical data or outcomes.*
 
@@ -24,6 +25,7 @@ we uncover actionable insights to improve early detection rates and guide target
 
 ## Data
 ![image alt](https://github.com/yvonnemetet-netizen/My-Image-folder-/blob/main/Skin_table_schema%20.png)
+
 The Entity Relationship Diagram (ERD) illustrates the logical relationships between the two tables — patient information and lesion information ensuring data integrity 
 and efficient query execution. Each patient record is uniquely identified by a patient_id, which serves as the primary key linking to corresponding lesion data. 
 This relational model enables seamless integration of demographic, clinical, and environmental variables, facilitating comprehensive analyses. 
@@ -64,31 +66,26 @@ MEL, despite being malignant, showed 0% bleeding, confirming that bleeding is no
 ## Query 3: Age and Gender Disparity
 ![image alt](https://github.com/yvonnemetet-netizen/My-Image-folder-/blob/main/Age_gender_disparity.png)
 
-This analysis explored demographic patterns across cancer types. Women developed MEL on average 17 years earlier than men, suggesting the need for gender-specific screening strategies. 
-Only MEL and NEV showed notable gender–age differences, implying potential biological or behavioral influences.
+This analysis explored demographic patterns across cancer types. Women developed MEL on average 17 years earlier than men, suggesting the need for gender-specific screening strategies. Only MEL and NEV showed notable gender-age differences, implying potential biological or behavioral influences.
 
 ## Query 4: Environmental Risk Factors
 ![image alt](https://github.com/yvonnemetet-netizen/My-Image-folder-/blob/main/environmental_factors.png)
 
 This query assessed how infrastructure and occupation influence cancer distribution. Over 74% of ACK cases occurred among individuals without piped water or sewage systems, 
-linking poor infrastructure to outdoor labor and chronic sun exposure. BCC showed a mixed socioeconomic profile, affecting both agricultural workers and residents of affluent 
-areas, indicating that risk spans all social groups. SCC and MEL were more frequently detected in regions with better infrastructure, suggesting improved healthcare access and 
-earlier detection rather than higher incidence. Pesticide exposure also emerged as an independent risk factor, compounding UV-related damage and elevating cancer risk among agricultural workers.
+linking poor infrastructure to outdoor labor and chronic sun exposure. BCC showed a mixed socioeconomic profile, affecting both agricultural workers and residents of affluent areas, indicating that risk spans all social groups. SCC and MEL were more frequently detected in regions with better infrastructure, suggesting improved healthcare access and earlier detection rather than higher incidence. Pesticide exposure also emerged as an independent risk factor, compounding UV-related damage and elevating cancer risk among agricultural workers.
 
 ## Query 5: Anatomical Cancer Distribution
 ![image alt](https://github.com/yvonnemetet-netizen/My-Image-folder-/blob/main/Anatomical_Cancer_Distribution.png)
 
 This analysis revealed strong anatomical patterns in skin cancer occurrence. Chronic sun-exposed regions such as the forearm and hand had the highest ACK rates (over 85%), 
-reflecting occupational UV damage. BCC was concentrated in high-exposure areas such as the nose, back, and neck. The lips emerged as a critical risk site, with more than 85% 
-of lesions being precancerous or malignant. MEL appeared more often on intermittently exposed regions like the back and thigh, indicating risks associated with occasional 
-intense sun exposure.
+reflecting occupational UV damage. BCC was concentrated in high-exposure areas such as the nose, back, and neck. The lips emerged as a critical risk site, with more than 85% of lesions being precancerous or malignant. MEL appeared more often on intermittently exposed regions like the back and thigh, indicating risks associated with occasional intense sun exposure.
 
 ## Query 6: Biopsy Confirmation Analysis
 ![image alt](https://github.com/yvonnemetet-netizen/My-Image-folder-/blob/main/Biopsy%20Patterns%20.png)
 
 Results demonstrated exceptional diagnostic precision among clinicians. Every malignant case (BCC, SCC, and MEL) was correctly identified and biopsied, while very few 
 benign lesions underwent biopsy—showing a low false-positive rate. This highlights strong clinical judgment and effective symptom-based triage. Although only 20.61% of 
-ACK cases were biopsied, those selected showed higher rates of concerning features—15% presented bleeding compared to 7% of non-biopsied cases. This pattern indicates 
+ACK cases were biopsied, those selected showed higher rates of concerning features- 15% presented bleeding compared to 7% of non-biopsied cases. This pattern indicates 
 that clinicians prioritized biopsies for lesions exhibiting clear malignant potential. 
 
 ## Recommendations
